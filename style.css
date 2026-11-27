@@ -1,0 +1,538 @@
+*{
+    margin: 0;
+    padding:0;
+    font-family: 'Poppins' ,sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: #000;
+    color:#fff;
+}
+header{
+    width:100%;
+    height:100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(netflix_images/header-image.png);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+    position:relative;
+    
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:10px 0;
+}
+
+#logo{
+    width:150px;
+    cursor: pointer;
+}
+
+nav button{
+    border:0;
+    outline:0;
+    background: #db0001;
+    color:#fff;
+    padding:7px 20px;
+    font-size:12px;
+    border-radius:4px;
+    margin-left:10px;
+    cursor: pointer;
+}
+nav button a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.lang-btn{
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+}
+
+.lang-btn img{
+    width: 10px;
+    margin-left: 10px;
+}
+
+#header-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    margin-top: 100px;
+    
+}
+
+#header-content h1{
+    font-size:40px;
+    line-height: 50px;
+    font-weight: 750;
+    max-width: 650px;
+}
+
+#header-content h3{
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.email-signup{
+    background:#fff;
+    border-radius:4px;
+    display:flex;
+    align-items: center;
+    margin-top: 30px;
+    outline:10px;
+    overflow: hidden;
+    
+}
+
+.email-signup input{
+    flex:1;
+    border: 0;
+    outline: 0;
+    margin-left: 20px;
+}
+
+
+.email-signup button{
+    background: #db0001;
+    border: 0;
+    margin-left: 30px;
+    outline:0;
+    color: #fff;
+    font-size:16px;
+    cursor: pointer;
+    padding: 15px 30px;
+    
+
+}
+/*-----trending-now----*/
+.trending{
+    background-color: black;
+    padding: 30px;
+    
+}
+
+.trending h2{
+    color:white;
+    font-size:30px;
+}
+.slider{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.trending-container{
+  
+    display:flex;
+    gap: 20px;
+    overflow-x:auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    
+}
+.arrowl{
+    text-decoration: none;
+    position: absolute;
+    z-index: 20;
+    background: rgba(50, 50, 50, 0.8);
+    color: white;
+    border: none;
+    padding: 20px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    outline: 10px;
+}
+.arrowr{
+    right: 0;
+    text-decoration: none;
+    position: absolute;
+    z-index: 20;
+    background: rgba(50, 50, 50, 0.8);
+    color: white;
+    border: none;
+    padding: 20px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    outline: 10px;
+}
+
+.movie-cards{
+  
+    position:relative;
+    flex-shrink: 0;
+    width: 180px;
+    height: 260px;
+    
+}
+
+.movie-cards img{
+   
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    position: relative;
+    transition: transform 0.3s ease;
+    cursor:pointer;
+
+}
+
+.rank{
+   
+    position:absolute;
+    left:-10px;
+    bottom:0;
+    font-size:100px;
+    color:rgb(219, 218, 217);
+    z-index: 2;
+    
+}
+
+.movie-cards:hover{
+
+    transform: scale(1.1);
+    z-index: 10;
+}
+
+
+
+
+/*------features----*/
+
+.features{
+
+    padding: 50px 12%;
+    font-size: 22px;
+
+}
+.row{
+    display: flex;
+    width:100%;
+    align-items: center;
+    flex-wrap:wrap;
+    padding:50px 0;
+}
+
+.text-col{
+    flex-basis: 50%;
+    margin-bottom: 20px;
+}
+.img-col{
+    flex-basis:50%;
+    margin-bottom: 20px;
+}
+
+.img-col img{
+    display: block;
+    width:90%;
+    margin:auto;
+}
+
+.features h2{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px
+}
+
+
+
+
+/*-----faq-----*/
+
+.faq {
+    padding:10px 12%;
+    text-align:center;
+    font-size:18px;
+}
+
+.faq h2{
+    font-weight: 500;
+    font-size: 40px;
+}
+
+
+.faquestions{
+    margin:60px auto;
+    width:100%;
+    max-width: 750px;
+}
+
+.faquestions li{
+    list-style: none;
+    width:100%;
+    padding: 5px;
+}
+
+.faquestions li label{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    background:#303030;
+    margin-bottom: 2px;
+    cursor:pointer;
+    position:relative;
+transition: transform 0.5s;}
+
+label::after{
+    content: '+';
+    right: 20px;
+    font-size: 34px;
+    position: absolute;
+}
+
+input[type="radio"]{
+    display:none;
+}
+
+.faquestions .content{
+    background: #303030;
+    text-align:left;
+    padding:0 20px;
+    max-height: 0;
+    overflow:hidden;
+    transition: max-height 0.5s, padding 0.5s;
+}
+
+.faquestions input[type="radio"]:checked + label +.content{
+    max-height: 600px;
+    padding: 30px 20px;
+}
+
+.faquestions input[type="radio"]:checked + label::after{
+    transform: rotate(35deg);
+}
+
+.faq .email-signup{
+    max-width: 600px;
+    margin:20px auto 60px;
+
+}
+.faq small{
+    font-size: 13px;
+}
+
+/*-------footer----*/
+
+footer{
+    padding:50px 15% 10px;
+    border-top:6px solid #333;
+    color:#777;
+}
+
+footer h2{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom:30px;
+}
+
+footer .col{
+    flex-basis: 25%;
+    flex-grow:1;
+    margin-bottom:20px;
+}
+
+footer .col a{
+    display: block;
+    text-decoration: none;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+footer .row{
+    align-items: flex-start;
+    padding: 10px 0;
+}
+
+footer .lang-btn{
+    color: #fff;
+    border-radius: 3px;
+}
+
+.copyright-txt{
+    font-size:14px;
+    margin-top:20px;
+    margin-bottom: 10px;
+}
+
+
+/*----media-queries-for-mobile-----*/
+
+@media (max-width:600px){
+
+    /*header*/
+    #logo{
+        width: 100px;
+    }
+    nav button{
+        padding:5px 10px;
+    }
+
+    nav .lang-btn{
+        padding:4px 8px
+    }
+    header{
+        height:auto;
+        min-height:600px;
+    }
+
+    #header-content{
+        position:relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        margin-top: 0;
+        transform:none;
+        padding-top:100px;
+        text-align: center;
+    }
+    #header-content h1{
+        font-size:28px;
+        line-height: 36px;
+        max-width: 100%;
+
+    }
+    .email-signup button{
+        font-size:12px;
+        padding:10px 15px;
+    }
+
+    .text-col, .img-col{
+        flex-basis: 100%;
+    }
+
+    /*features*/
+    .features h2{
+        font-size: 30px;
+    }
+    .features p{
+        font-size:15px;
+    }
+    .row:nth-child(2), .row:nth-child(4){
+        flex-direction: column-reverse;
+    }
+
+    .features .row{
+        padding: 10px 0;
+    }
+
+    /*faq*/
+    .faq h2{
+        font-size:20px;
+    }
+    .faquestions .content{
+        font-size:14px;
+    }
+
+    .faquestions li label {
+        padding:10px;
+        font-size:14px;
+    }
+
+/*trending now*/
+    .trending {
+        padding: 10px;
+    }
+
+    .trending h2 {
+        font-size: 18px;
+    }
+
+    .trending-container {
+        gap: 12px;
+    }
+
+    .movie-cards {
+        flex: 0 0 120px;
+        height: 180px;
+    }
+
+    .movie-cards img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .rank {
+        font-size: 65px;
+    }
+
+    .arrow {
+        display: none;
+    }
+
+}
+
+/*----media-queries-for-tablet-----*/
+@media (min-width:601px) and (max-width:900px){
+    /*header*/
+    header{
+        padding: 10px 5%;
+        height:85vh;
+    }
+
+    #logo{
+        width:120px;
+
+    }
+    #header-content{
+        width: 85%;
+        margin-top: 60px;
+    }
+
+    #header-content h1{
+        font-size: 36px;
+        line-height: 44px;
+
+    }
+
+    #header-content p{
+        font-size:15px;
+    }
+
+    /* trending now*/
+
+    .trending{
+        padding: 25px 5%;
+
+    }
+    .trending h1{
+        font-size: 26px;
+    }
+
+    .trending-container{
+        gap: 18px;
+    }
+    .movie-cards{
+        flex: 0 0 150px;
+        width:150px;
+        height:220px;
+    }
+    .rank{
+        font-size:85px;
+    }
+
+    /*features*/
+    .features{
+        padding: 40px 7%;
+    }
+    .features h2{
+        font-size: 30px;
+    }
+    .text-col, .img-col{
+        flex-basis:50%;
+    }
+
+
+}
